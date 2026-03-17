@@ -1,19 +1,19 @@
 # Cześć, jestem Kacper! 👋
 
 ### 🚀 O mnie
-Jestem studentem Informatyki Algorytmicznej na Politechnice Wrocławskiej. Interesuję się programowaniem aplikacji wobowych Full Stac i robieniu gier w językach takich jak C++.
+Jestem studentem Informatyki Algorytmicznej na Politechnice Wrocławskiej. Interesuję się programowaniem aplikacji wobowych full stac i robieniu gier w językach takich jak C++ czy Python.
 
 ### Przykłady prywatnych projektów
 #### Szachy Online
 * **Stack**: `React`, `Typescript`, `Astro`, `Postresql`, `Websockets`
 * **Kluczowe wyzwania:** Własna implementacja logiki gry od zera, praca z bazą danych, własna implementacja systemu logowania, system gier online, zapraszania do znajomych itp.
-* **Czego się nauczyłem:** Jak tworzyć projekt, by można było do niego wracać przez lata.
+* **Czego się nauczyłem:** Jak tworzyć projekt zgodnie ze wzorcem Model-View-Controller, by można było do niego wracać przez lata.
 * **URL** [Zapraszam do gry](https://kltpl-chess-game.vercel.app/)
 * **Github** [Link do repozytorium](https://github.com/KLTPL/chess-game)
 
 #### Chat app (work in progress)
 * **Stack**: `NextJS`, `React`, `Prisma`, `Postgresql`, `Socket-io`
-* **Kluczowe wyzwania:** Stworzenie serwera Websocketowego, cashing, łączenie Frontendu i Backendu.
+* **Kluczowe wyzwania:** Stworzenie serwera Websocketowego, cashing, łączenie frontendu i backendu.
 * **Github** [Link do repozytorium](https://github.com/KLTPL/chat-app/)
 
 #### Było ich jeszcze parę... Zobacz moje repozytoria!
