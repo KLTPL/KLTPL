@@ -20,19 +20,19 @@ Jestem studentem Informatyki Algorytmicznej na Politechnice Wrocławskiej. Inter
 ---
 
 ### 💼 Doświadczenie komercyjne (NDA Portfolio)
-#### 🔹 Strona internetowa FTM Robots
+#### 🔹 Strona internetowa Meeligo
 * **Rola:** Fullstack Developer
+* **Stack:** `NextJS`, `TailwindCSS`, `Prisma`, `next-intl`
+* **Kluczowe wyzwanie:** Projekt strony, stworzenie nowoczesnego designu strony w dwóch wersjach językowych.
+* **Czego się nauczyłem:** Projektowania schematu bazy danych, łączenia z zewnętrznymi API.
+* **URL** https://meeligo.com/
+
+#### 🔹 Strona internetowa FTM Robots
+* **Rola:** Frontend Developer
 * **Stack:** `Astro`, `React`, `TailwindCSS`
 * **Kluczowe wyzwanie:** Projekt strony, stworzenie Frontend - wszystko poza podstronami innymi niż "Home" i "O nas", hosting, responsywnosć.
 * **Czego się nauczyłem:** Pracy w zespole i tworzenia spójnego designu.
 * **URL** https://ftmrobots.pl/
-
-#### 🔹 Strona internetowa CertDOM
-* **Rola:** Frontend Developer
-* **Stack:** `Astro`, `React`, `TailwindCSS`
-* **Kluczowe wyzwanie:** Projekt strony, stworzenie Frontend i responsywnosć.
-* **Czego się nauczyłem:** Skromny projekt, ale nauczył mnie pracy z klientem i odpowiadania na jego oczekiwania.
-* **URL** Strona już niedostępna :(
 
 ---
 
