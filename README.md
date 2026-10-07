@@ -2,7 +2,7 @@
 
 ### 🚀 O mnie
 
-Jestem studentem Informatyki Algorytmicznej na Politechnice Wrocławskiej. Interesuję się programowaniem aplikacji webowych full stack i robieniu prostych gier w językach takich jak C++ czy Python.
+Jestem studentem Informatyki Algorytmicznej na Politechnice Wrocławskiej. Webdevem zajmuję się od szkoły podstawowej, a aktualnie specjalizuję się robieniem aplikacji webowych full stack technologiami wymienionymi poniżej.
 
 ---
 
@@ -27,5 +27,5 @@ Jestem studentem Informatyki Algorytmicznej na Politechnice Wrocławskiej. Inter
 ---
 
 ### 📫 Kontakt
-* **LinkedIn:** [link do profilu](https://www.linkedin.com/in/kacper-lebiedzi%C5%84ski-0395a93b7/)
-* **Email:** <k.lebiedzinski@tuta.com>
+* **LinkedIn:** [link do profilu](https://www.linkedin.com/in/kacper-lebiedzinski-kodlab/)
+* **Email:** <kontakt@kodlab.pl>
