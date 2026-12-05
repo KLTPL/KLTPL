@@ -4,6 +4,8 @@
 
 Jestem studentem Informatyki Algorytmicznej na Politechnice Wrocławskiej. Webdevem zajmuję się od szkoły podstawowej, a aktualnie specjalizuję się robieniem aplikacji webowych full stack technologiami wymienionymi poniżej.
 
+[KodLab](https://kodlab.pl)
+
 ---
 
 ### 🛠️ Tech Stack
